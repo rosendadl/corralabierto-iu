@@ -4,8 +4,6 @@ import corralOscuroHtml from './corral-oscuro.html?raw'
 import './CorralOscuroPage.css'
 
 /**
- * A protected React route hosts the Stitch prototype in an isolated iframe.
- * The parent application owns the authenticated session and the route guard.
  * The prototype cannot access the token or call authenticated APIs.
  */
 export default function CorralOscuroPage() {
