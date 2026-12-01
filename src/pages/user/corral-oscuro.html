@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="es" class="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>El Corral Oscuro - Menú Clandestino (Broma)</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&family=JetBrains+Mono:wght@400;500;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            mono: ['"JetBrains Mono"', 'monospace'],
+            display: ['"Chakra Petch"', 'sans-serif'],
+            sans: ['"Inter"', 'sans-serif']
+          },
+          colors: {
+            toxic: {
+              300: '#bef264',
+              400: '#a3e635',
+              500: '#84cc16'
+            },
+            danger: {
+              400: '#f87171',
+              500: '#ef4444',
+              600: '#dc2626'
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .crt-scanlines {
+      background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.4) 50%), linear-gradient(90deg, rgba(255, 0, 0, 0.03), rgba(0, 255, 0, 0.01), rgba(0, 0, 255, 0.03));
+      background-size: 100% 3px, 6px 100%;
+      pointer-events: none;
+    }
+    .neon-border {
+      box-shadow: 0 0 15px rgba(163, 230, 53, 0.15), inset 0 0 15px rgba(163, 230, 53, 0.05);
+    }
+    .neon-border-hover:hover {
+      box-shadow: 0 0 25px rgba(163, 230, 53, 0.35), 0 0 5px rgba(163, 230, 53, 0.8);
+    }
+    .hazard-stripe {
+      background: repeating-linear-gradient(
+        -45deg,
+        #eab308,
+        #eab308 18px,
+        #111827 18px,
+        #111827 36px
+      );
+    }
+    .glitch-text {
+      text-shadow: 2px 2px 0px #ef4444, -2px -2px 0px #a3e635;
+    }
+  </style>
+</head>
+<body class="bg-[#090d12] text-[#f3f4f6] font-sans antialiased min-h-screen relative overflow-x-hidden selection:bg-toxic-400 selection:text-black">
+
+  <!-- CRT overlay aesthetic -->
+  <div class="fixed inset-0 crt-scanlines z-50 pointer-events-none opacity-40"></div>
+
+  <!-- HAZARD TOP BANNER -->
+  <div class="hazard-stripe py-2 px-4 border-b-2 border-black sticky top-0 z-40 shadow-lg">
+    <div class="max-w-7xl mx-auto flex items-center justify-between text-black font-mono font-black text-xs sm:text-sm tracking-wider uppercase">
+      <div class="flex items-center gap-2 overflow-hidden whitespace-nowrap animate-pulse">
+        <span>⚠️ [ PROTOCOLO CLANDESTINO ACTIVADO ]</span>
+        <span class="hidden md:inline">• ESTO ES UN EASTER EGG DE BROMA INOFENSIVA</span>
+        <span>• NADIE SALDRÁ LASTIMADO, PERO SÍ MUY OFENDIDO ⚠️</span>
+      </div>
+      <span class="bg-black text-toxic-400 px-2 py-0.5 rounded text-[11px] font-mono tracking-widest hidden sm:inline">SATIRE_MODE::ON</span>
+    </div>
+  </div>
+
+  <!-- MINIMALIST SECRET HEADER -->
+  <header class="bg-[#0d121b]/95 backdrop-blur border-b border-gray-800/80 sticky top-9 z-30 px-4 lg:px-8 py-3.5">
+    <div class="max-w-7xl mx-auto flex items-center justify-between">
+      
+      <!-- Brand Logo Glitched -->
+      <div class="flex items-center gap-3">
+        <div class="relative w-10 h-10 rounded bg-black/80 border border-toxic-400/50 p-1 flex items-center justify-center overflow-hidden group">
+          <img src="/corral-oscuro/corral-abierto-logo.png" alt="Corral Abierto Logo" class="w-8 h-8 filter invert hue-rotate-90 transform rotate-180 brightness-125 opacity-90 transition-transform group-hover:scale-110">
+          <span class="absolute -bottom-1 -right-1 text-[8px] bg-red-600 font-mono font-bold px-1 text-white">404</span>
+        </div>
+        <div>
+          <div class="flex items-center gap-2">
+            <span class="font-mono font-extrabold text-sm sm:text-base tracking-tighter text-white glitch-text">CORRAL_OSCURO.SH</span>
+            <span class="text-[10px] font-mono uppercase px-1.5 py-0.5 bg-red-950/80 border border-red-600 text-red-400 font-bold rounded">DEEP_RANCHO</span>
+          </div>
+          <p class="text-[11px] text-gray-400 font-mono flex items-center gap-1.5">
+            <span class="w-1.5 h-1.5 rounded-full bg-toxic-400 animate-ping"></span>
+            Conexión cifrada a la cloaca pecuaria
+          </p>
+        </div>
+      </div>
+
+      <!-- Panic Button (Back to normal site) -->
+      <a href="/user" target="_top" class="flex items-center gap-2 bg-danger-600 hover:bg-danger-500 text-white font-mono font-bold text-xs sm:text-sm px-4 py-2 border-2 border-red-400 shadow-[0_0_15px_rgba(239,68,68,0.4)] transition-all hover:scale-105 active:scale-95 group">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 text-white group-hover:-translate-x-0.5 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M11 15l-3-3m0 0l3-3m-3 3h8M3 12a9 9 0 1118 0 9 9 0 01-18 0z" />
+        </svg>
+        <span>🚨 BOTÓN DE PÁNICO: REGRESAR A LA SUPERFICIE</span>
+      </a>
+
+    </div>
+  </header>
+
+  <!-- MAIN CONTAINER -->
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-16">
+
+    <!-- HERO SECTION -->
+    <section class="relative border border-toxic-400/30 bg-[#0e141f] p-6 sm:p-10 rounded-sm neon-border overflow-hidden">
+      <!-- Cyber background grid lines -->
+      <div class="absolute inset-0 bg-[radial-gradient(#1f2937_1px,transparent_1px)] [background-size:16px_16px] opacity-30 pointer-events-none"></div>
+      
+      <div class="relative z-10 max-w-4xl space-y-5">
+        <div class="inline-flex items-center gap-2 px-3 py-1 bg-black/60 border border-toxic-400/60 rounded text-toxic-400 font-mono text-xs tracking-widest uppercase">
+          <span class="text-toxic-400">⚡</span> ACCESO NO AUTORIZADO // SUBNIVEL -14 // EASTER EGG SARCÁSTICO
+        </div>
+
+        <h1 class="font-mono text-3xl sm:text-5xl lg:text-6xl font-black tracking-tight text-white uppercase leading-none">
+          ACCESO NO AUTORIZADO:<br>
+          <span class="text-toxic-400 glitch-text">EL CORRAL OSCURO</span>
+        </h1>
+
+        <p class="text-base sm:text-xl text-gray-300 font-sans leading-relaxed border-l-4 border-toxic-400 pl-4">
+          ¿Alguien te cae mal? ¿Tu vecino se queja del canto de tus gallinas a las 5:00 AM? 
+          Envíale un regalo directo desde el fondo de nuestros potreros. 
+          <strong class="text-toxic-300 font-mono">100% orgánico, 100% biodegradable y 100% anónimo.</strong>
+        </p>
+
+        <div class="flex flex-wrap items-center gap-4 pt-2 font-mono text-xs">
+          <div class="flex items-center gap-2 bg-black/70 px-3 py-2 border border-gray-800 text-gray-300">
+            <span class="text-green-400">✔</span> Sin Guía REEMO requerida
+          </div>
+          <div class="flex items-center gap-2 bg-black/70 px-3 py-2 border border-gray-800 text-gray-300">
+            <span class="text-yellow-400">☣</span> Certificado Cero Higiene
+          </div>
+          <div class="flex items-center gap-2 bg-black/70 px-3 py-2 border border-gray-800 text-gray-300">
+            <span class="text-toxic-400">📦</span> Empaque hermético sorpresa
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECRET PRODUCT CATALOG -->
+    <section class="space-y-6">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between border-b border-gray-800 pb-4 gap-2">
+        <div>
+          <span class="text-xs font-mono text-toxic-400 uppercase tracking-widest">// ARSENAL DE VENGANZA RURAL</span>
+          <h2 class="text-2xl sm:text-3xl font-mono font-bold text-white uppercase">Menú Clandestino de Envíos</h2>
+        </div>
+        <p class="text-xs font-mono text-gray-500">3 ÍTEMS DISPONIBLES EN STOCK CLANDESTINO</p>
+      </div>
+
+      <!-- 3-COLUMNS PRODUCT GRID (Stacks on mobile) -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+        <!-- PRODUCT 1: PASTEL DE VACA -->
+        <article class="bg-[#111722] border border-gray-800 hover:border-toxic-400/80 rounded-none p-6 flex flex-col justify-between transition-all duration-300 neon-border-hover group relative">
+          <div class="absolute -top-3 right-4 bg-toxic-400 text-black font-mono font-extrabold text-[10px] px-2 py-0.5 tracking-wider uppercase">
+            #1 MÁS POPULAR
+          </div>
+
+          <div class="space-y-4">
+            <!-- Visual item frame -->
+            <div class="h-48 bg-black/70 border border-gray-800 rounded-none flex items-center justify-center p-4 relative overflow-hidden group-hover:border-toxic-400/40 transition-colors">
+              <div class="text-center space-y-2">
+                <div class="text-5xl transform group-hover:scale-110 transition-transform filter drop-shadow">📦💩</div>
+                <span class="inline-block text-[11px] font-mono text-yellow-500 bg-yellow-950/40 px-2 py-0.5 border border-yellow-800">
+                  Caja perforada con marcas sospechosas
+                </span>
+              </div>
+              <div class="absolute bottom-2 left-2 text-[9px] font-mono text-gray-600">ID: BOT-VACA-01</div>
+              <div class="absolute top-2 right-2 text-toxic-400 text-xs font-mono">AROMA::FUERTE</div>
+            </div>
+
+            <div class="space-y-2">
+              <div class="flex items-baseline justify-between">
+                <h3 class="font-mono text-lg font-bold text-white group-hover:text-toxic-400 transition-colors">
+                  Pastel de Vaca Premium
+                </h3>
+                <span class="text-xs font-mono text-toxic-400 font-bold">Fresco</span>
+              </div>
+              <p class="text-sm text-gray-400 leading-relaxed font-sans">
+                Fresco de esta mañana, recolectado artesanalmente en el corral #4. Ideal para "fertilizar" el tapete de la entrada de tu peor enemigo o vecino ruidoso. Textura cremosa e inigualable.
+              </p>
+            </div>
+
+            <!-- Bullet perks -->
+            <ul class="text-xs font-mono text-gray-500 space-y-1 border-t border-gray-800/80 pt-3">
+              <li class="flex items-center gap-1.5"><span class="text-toxic-400">•</span> Peso aprox: 2.5 kg netos</li>
+              <li class="flex items-center gap-1.5"><span class="text-toxic-400">•</span> Empaque: Caja de cartón reciclado húmedo</li>
+            </ul>
+          </div>
+
+          <div class="mt-6 pt-4 border-t border-gray-800/80 space-y-3">
+            <div class="flex items-baseline justify-between">
+              <span class="text-xs font-mono text-gray-400">PRECIO:</span>
+              <span class="font-mono text-base sm:text-lg font-extrabold text-white">
+                $0.00 <span class="text-xs text-toxic-400 font-normal">(El karma es gratis)</span>
+              </span>
+            </div>
+            <button onclick="selectProduct('Pastel de Vaca Premium')" class="w-full bg-[#1e293b] hover:bg-toxic-400 text-toxic-300 hover:text-black font-mono font-bold text-xs uppercase py-3 px-4 border border-toxic-400/60 hover:border-toxic-400 transition-all flex items-center justify-center gap-2">
+              <span>Enviar Abono Sorpresa</span>
+              <span>→</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- PRODUCT 2: MOSCAS DE ESTABLO -->
+        <article class="bg-[#111722] border border-gray-800 hover:border-toxic-400/80 rounded-none p-6 flex flex-col justify-between transition-all duration-300 neon-border-hover group relative">
+          <div class="space-y-4">
+            <!-- Visual item frame -->
+            <div class="h-48 bg-black/70 border border-gray-800 rounded-none flex items-center justify-center p-4 relative overflow-hidden group-hover:border-toxic-400/40 transition-colors">
+              <div class="text-center space-y-2">
+                <div class="text-5xl transform group-hover:scale-110 transition-transform filter drop-shadow">🫙🪰</div>
+                <span class="inline-block text-[11px] font-mono text-toxic-400 bg-green-950/40 px-2 py-0.5 border border-toxic-800">
+                  Frasco de vidrio presurizado
+                </span>
+              </div>
+              <div class="absolute bottom-2 left-2 text-[9px] font-mono text-gray-600">ID: PLG-MOSCA-1K</div>
+              <div class="absolute top-2 right-2 text-yellow-400 text-xs font-mono animate-bounce">ZZZZzzzz!</div>
+            </div>
+
+            <div class="space-y-2">
+              <div class="flex items-baseline justify-between">
+                <h3 class="font-mono text-lg font-bold text-white group-hover:text-toxic-400 transition-colors">
+                  Enjambre de Moscas de Establo
+                </h3>
+                <span class="text-xs font-mono text-yellow-400 font-bold">Zumbido 100%</span>
+              </div>
+              <p class="text-sm text-gray-400 leading-relaxed font-sans">
+                1,000 moscas furiosas recién alimentadas que no dejarán dormir a nadie en un radio de 50 metros. Se entregan en frasco térmico con tapa de liberación ultra-fácil y rápida.
+              </p>
+            </div>
+
+            <!-- Bullet perks -->
+            <ul class="text-xs font-mono text-gray-500 space-y-1 border-t border-gray-800/80 pt-3">
+              <li class="flex items-center gap-1.5"><span class="text-toxic-400">•</span> Autonomía: 7 días de irritación pura</li>
+              <li class="flex items-center gap-1.5"><span class="text-toxic-400">•</span> Incluye cebo oloroso de bienvenida</li>
+            </ul>
+          </div>
+
+          <div class="mt-6 pt-4 border-t border-gray-800/80 space-y-3">
+            <div class="flex items-baseline justify-between">
+              <span class="text-xs font-mono text-gray-400">PRECIO:</span>
+              <span class="font-mono text-lg font-extrabold text-white">
+                $50.00 <span class="text-xs text-gray-400 font-normal">/ Frasco</span>
+              </span>
+            </div>
+            <button onclick="selectProduct('Enjambre de Moscas de Establo')" class="w-full bg-[#1e293b] hover:bg-toxic-400 text-toxic-300 hover:text-black font-mono font-bold text-xs uppercase py-3 px-4 border border-toxic-400/60 hover:border-toxic-400 transition-all flex items-center justify-center gap-2">
+              <span>Liberar la Plaga</span>
+              <span>→</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- PRODUCT 3: GORGOJOS -->
+        <article class="bg-[#111722] border border-gray-800 hover:border-toxic-400/80 rounded-none p-6 flex flex-col justify-between transition-all duration-300 neon-border-hover group relative">
+          <div class="space-y-4">
+            <!-- Visual item frame -->
+            <div class="h-48 bg-black/70 border border-gray-800 rounded-none flex items-center justify-center p-4 relative overflow-hidden group-hover:border-toxic-400/40 transition-colors">
+              <div class="text-center space-y-2">
+                <div class="text-5xl transform group-hover:scale-110 transition-transform filter drop-shadow">🌾🐛</div>
+                <span class="inline-block text-[11px] font-mono text-red-400 bg-red-950/40 px-2 py-0.5 border border-red-800">
+                  Costal de yute con perforación
+                </span>
+              </div>
+              <div class="absolute bottom-2 left-2 text-[9px] font-mono text-gray-600">ID: PLG-GORGO-99</div>
+              <div class="absolute top-2 right-2 text-danger-400 text-xs font-mono">VORAZ</div>
+            </div>
+
+            <div class="space-y-2">
+              <div class="flex items-baseline justify-between">
+                <h3 class="font-mono text-lg font-bold text-white group-hover:text-toxic-400 transition-colors">
+                  Invasión de Gorgojos
+                </h3>
+                <span class="text-xs font-mono text-red-400 font-bold">Devorador</span>
+              </div>
+              <p class="text-sm text-gray-400 leading-relaxed font-sans">
+                ¿Tu competidor presume su tonelada de avena y silo? Un solo puñado de estos diminutos amiguitos convertirá su cosecha de maíz en polvo fino en cuestión de horas.
+              </p>
+            </div>
+
+            <!-- Bullet perks -->
+            <ul class="text-xs font-mono text-gray-500 space-y-1 border-t border-gray-800/80 pt-3">
+              <li class="flex items-center gap-1.5"><span class="text-toxic-400">•</span> Rendimiento: Destruye 5 sacos por día</li>
+              <li class="flex items-center gap-1.5"><span class="text-toxic-400">•</span> Inmunes a oraciones y súplicas</li>
+            </ul>
+          </div>
+
+          <div class="mt-6 pt-4 border-t border-gray-800/80 space-y-3">
+            <div class="flex items-baseline justify-between">
+              <span class="text-xs font-mono text-gray-400">PRECIO:</span>
+              <span class="font-mono text-lg font-extrabold text-white">
+                $120.00 <span class="text-xs text-gray-400 font-normal">/ Kilo</span>
+              </span>
+            </div>
+            <button onclick="selectProduct('Invasión de Gorgojos')" class="w-full bg-[#1e293b] hover:bg-toxic-400 text-toxic-300 hover:text-black font-mono font-bold text-xs uppercase py-3 px-4 border border-toxic-400/60 hover:border-toxic-400 transition-all flex items-center justify-center gap-2">
+              <span>Arruinar Cosecha</span>
+              <span>→</span>
+            </button>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- FORMULARIO DE ENVÍO CLANDESTINO (DETALLES DEL ATAQUE) -->
+    <section class="border-2 border-toxic-400/60 bg-[#0d131d] p-6 sm:p-10 shadow-[0_0_30px_rgba(163,230,53,0.1)] relative">
+      <!-- Terminal header -->
+      <div class="flex items-center justify-between pb-6 border-b border-gray-800 mb-8">
+        <div class="flex items-center gap-3">
+          <div class="flex gap-1.5">
+            <span class="w-3 h-3 rounded-full bg-red-500 inline-block"></span>
+            <span class="w-3 h-3 rounded-full bg-yellow-500 inline-block"></span>
+            <span class="w-3 h-3 rounded-full bg-green-500 inline-block"></span>
+          </div>
+          <h2 class="font-mono font-bold text-xl sm:text-2xl text-white uppercase tracking-wider flex items-center gap-2">
+            <span>💀</span> PROTOCOLO DE LANZAMIENTO: DETALLES DEL ATAQUE
+          </h2>
+        </div>
+        <span class="text-xs font-mono text-toxic-400 hidden sm:inline">[ENCRYPTION: 4096-BIT BROMA]</span>
+      </div>
+
+      <form id="attack-form" onsubmit="event.preventDefault(); triggerLaunch();" class="space-y-6">
+        
+        <!-- Target Selection summary badge -->
+        <div class="bg-black/60 border border-gray-800 p-3.5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2">
+          <div class="font-mono text-xs text-gray-400">
+            ARMA SELECCIONADA: <span id="selected-weapon" class="text-toxic-400 font-bold">Pastel de Vaca Premium ($0.00)</span>
+          </div>
+          <span class="text-[11px] font-mono text-yellow-500 bg-yellow-950/40 px-2 py-0.5 border border-yellow-800">
+            🚚 Entrega en camión sin placas ni logotipos
+          </span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          
+          <!-- Input: Victim Name -->
+          <div class="space-y-2">
+            <label class="block font-mono text-xs uppercase tracking-wider text-gray-300">
+              Nombre de la Víctima <span class="text-gray-500 lowercase">(opcional)</span>
+            </label>
+            <div class="relative">
+              <input type="text" placeholder="Ej. El compadre Don Eustaquio o 'Mi ex'" class="w-full bg-black/80 border border-gray-700 focus:border-toxic-400 focus:ring-1 focus:ring-toxic-400 text-white font-mono text-sm px-4 py-3 placeholder-gray-600 outline-none transition-all">
+              <span class="absolute right-3 top-3 text-gray-600 font-mono text-xs">🎯</span>
+            </div>
+          </div>
+
+          <!-- Input: Victim Address -->
+          <div class="space-y-2">
+            <label class="block font-mono text-xs uppercase tracking-wider text-gray-300">
+              Dirección del Desastre <span class="text-red-400">*</span>
+            </label>
+            <div class="relative">
+              <input required type="text" placeholder="Calle, rancho, número o coordenadas GPS" class="w-full bg-black/80 border border-gray-700 focus:border-toxic-400 focus:ring-1 focus:ring-toxic-400 text-white font-mono text-sm px-4 py-3 placeholder-gray-600 outline-none transition-all">
+              <span class="absolute right-3 top-3 text-gray-600 font-mono text-xs">📍</span>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Input: Anonymous Note -->
+        <div class="space-y-2">
+          <label class="block font-mono text-xs uppercase tracking-wider text-gray-300">
+            Mensaje Anónimo para la Tarjeta de Felicitación <span class="text-toxic-400">*</span>
+          </label>
+          <textarea rows="3" placeholder="Ej: 'Con amor de tu vecino favorito, para que no olvides el aroma del campo.' o 'Esto es por poner reggaetón a las 6 am'." class="w-full bg-black/80 border border-gray-700 focus:border-toxic-400 focus:ring-1 focus:ring-toxic-400 text-white font-mono text-sm p-4 placeholder-gray-600 outline-none transition-all resize-none"></textarea>
+        </div>
+
+        <!-- Delivery Option Checkboxes -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+          <label class="flex items-center gap-3 bg-black/40 border border-gray-800 p-3 cursor-pointer hover:border-gray-700">
+            <input type="checkbox" checked class="w-4 h-4 rounded-none accent-toxic-400 bg-gray-900 border-gray-700">
+            <span class="text-xs font-mono text-gray-300">Añadir moño rosa sarcástico de regalo (+ $0)</span>
+          </label>
+          <label class="flex items-center gap-3 bg-black/40 border border-gray-800 p-3 cursor-pointer hover:border-gray-700">
+            <input type="checkbox" checked class="w-4 h-4 rounded-none accent-toxic-400 bg-gray-900 border-gray-700">
+            <span class="text-xs font-mono text-gray-300">Borrar huellas dactilares y ADN del mensajero</span>
+          </label>
+        </div>
+
+        <!-- BIG RED LAUNCH BUTTON -->
+        <div class="pt-6">
+          <button type="submit" class="w-full bg-gradient-to-r from-red-600 via-danger-600 to-red-700 hover:from-red-500 hover:to-red-600 text-white font-mono font-black text-lg sm:text-xl py-5 px-8 border-2 border-red-400 shadow-[0_0_35px_rgba(239,68,68,0.5)] transition-all hover:scale-[1.01] active:scale-[0.99] flex items-center justify-center gap-4 group">
+            <span class="text-2xl animate-pulse">🔴</span>
+            <span class="tracking-widest uppercase">EJECUTAR VENGANZA ANÓNIMA</span>
+            <span class="text-2xl group-hover:rotate-12 transition-transform">🚀</span>
+          </button>
+          <p class="text-center font-mono text-[11px] text-gray-500 mt-2">
+            SIMULACIÓN: No se realiza ningún envío ni se guardan los datos. Esto es 100% ficción y ninguna vaca fue sobornada.
+          </p>
+        </div>
+
+      </form>
+
+      <!-- SIMULATED SUCCESS MODAL (Hidden by default) -->
+      <div id="success-modal" class="hidden fixed inset-0 z-50 bg-black/90 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-[#0e1622] border-2 border-toxic-400 max-w-lg w-full p-6 sm:p-8 neon-border text-center space-y-5">
+          <div class="text-6xl">💣💨</div>
+          <h3 class="font-mono text-2xl font-bold text-toxic-400 uppercase">¡ORDEN DE VENGANZA REGISTRADA!</h3>
+          <p class="text-sm text-gray-300 font-sans leading-relaxed">
+            Nuestros mensajeros clandestinos han cargado el paquete en el tractor nocturno. 
+            Tu víctima recibirá una sorpresa inolvidable.
+          </p>
+          <div class="bg-black/80 border border-gray-800 p-3 text-xs font-mono text-yellow-400">
+            Recuerda: Esta fue una broma dentro de <strong>Corral Abierto</strong>. Vuelve a comprar ganado real antes de que te descubran.
+          </div>
+          <div class="flex gap-3 pt-2">
+            <button onclick="closeModal()" class="flex-1 bg-gray-800 hover:bg-gray-700 text-white font-mono font-bold text-xs py-3 uppercase">
+              Enviar Otro Ataque
+            </button>
+            <a href="/user" target="_top" class="flex-1 bg-toxic-400 hover:bg-toxic-300 text-black font-mono font-bold text-xs py-3 uppercase flex items-center justify-center">
+              Ir al Sitio Normal
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- DISCLAIMER / SATIRE FOOTER -->
+    <footer class="border-t border-gray-800/80 pt-8 pb-16 font-mono text-xs text-gray-500 text-center space-y-3">
+      <p class="text-gray-400">
+        © 2026 EL CORRAL OSCURO — EASTER EGG HUMORÍSTICO DE CORRAL ABIERTO
+      </p>
+      <p class="max-w-2xl mx-auto text-[11px] text-gray-600">
+        AVISO LEGAL: Esta interfaz es una parodia interactiva de diseño sin fines de daño real. Las plagas y abonos ficticios son propiedad de la imaginación ganadera.
+      </p>
+      <div class="pt-2">
+        <a href="/user" target="_top" class="inline-block px-4 py-2 border border-gray-800 text-gray-400 hover:text-white hover:border-gray-600 uppercase text-[11px]">
+          ← Regresar al Catálogo Oficial de Ganado
+        </a>
+      </div>
+    </footer>
+
+  </main>
+
+  <script>
+    function selectProduct(name) {
+      document.getElementById('selected-weapon').innerText = name;
+      document.getElementById('attack-form').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function triggerLaunch() {
+      document.getElementById('success-modal').classList.remove('hidden');
+    }
+
+    function closeModal() {
+      document.getElementById('success-modal').classList.add('hidden');
+    }
+  </script>
+
+</body>
+</html>
